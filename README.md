@@ -15,7 +15,7 @@ Mini projet pour apprendre React et ses concepts fondamentaux.
 
 ```bash
 # Cloner le repo
-git clone https://github.com/votre-username/veto-dashboard.git
+git clone https://github.com/Jordan-Robin/Learn-React.git
 
 # Installer les dépendances
 cd veto-dashboard
